@@ -1,0 +1,282 @@
+/* global */
+body 
+{   
+    margin:0;
+    padding:0;
+    background-color:White;	
+    font-family:Arial,sans-serif;
+	font-size:11px;
+	color:#797b7b;
+}
+
+img { border: 0; }
+
+form { margin:0;
+    padding:0;}
+a {
+	text-decoration: none;
+	color:#797b7b;
+}
+a:link {
+	text-decoration: none;
+}
+
+a:visited {
+	text-decoration: none;
+}
+/* end global*/
+                 
+/* navigation bar */
+.header
+{
+    width: 760px;
+    margin: 0 auto 0 auto;
+    padding: 65px 0 0 0;
+    }
+    
+.logo
+{
+    float: left;
+    width: 150px;
+    }
+.logo img{border:none 0 white;}
+.navigation
+{
+    float: right;
+    padding-top:11px;
+    }
+.breadcrumbs 
+ {
+    clear:both;
+    padding: 0;
+    margin: 0 auto;
+    width: 760px;
+    text-align:right;
+}   
+.breadcrumbs ul
+{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.breadcrumbs li
+{
+    display: inline;
+}
+/*
+    padding: 0 0 0 0;
+    margin: 0 0 0 0;
+
+.navbar p{float:right;vertical-align:bottom; padding:7px 30px;}
+                
+.logo {float: left;width:150px;padding-left:15px;height:35px;}
+
+.breadcrumbs 
+{
+    padding: 0 20px;
+    margin: 0;
+    text-align: right;
+    float: right;
+    width: 760px;
+}
+
+*/
+.links {height:35px;}
+.links ul{vertical-align:bottom;float: right;list-style-type: none;padding: 0;
+    margin: 0;
+}.links li{display: inline;}
+/* end navigation bar */
+
+/* home page*/
+.home 
+{
+    width: 550px;
+    margin: 0px auto 0 auto;
+    padding-top:25px;
+}
+
+.home img
+{
+    border:none 0 white;
+}
+/* end home page*/
+
+/* footer */
+.footer
+{
+    width: 760px;
+    margin: 0 auto;
+    text-align:right;
+}
+
+.footer a{color:#797b7b;
+                text-decoration: underline;}
+.footer a:visited {color:#797b7b;
+	text-decoration: underline;
+}
+/* 
+    padding: 24px 36px 0 0;
+    font-family:Arial,sans-serif;
+	font-size:11px;
+	color:#C0C0C0;
+
+*/
+/* end footer */
+    
+/* plack */
+.plack {width: 760px;margin: 0 auto;}
+.plackcontent 
+{
+    text-align: left;
+	margin: 0 0 0 0;
+    padding: 8px 8px 8px 8px;
+    font-family:Arial,sans-serif;
+	font-size:11px;
+	color:white;
+	}
+	
+.plackcontent img {
+	border: none 0 white;
+}
+
+.plackcontent a
+{
+color:White;
+text-decoration: underline;
+}
+
+.plackcontent a:visited
+{
+color:White;
+text-decoration: underline;
+}
+
+.more
+{
+    left: 80%;
+    position: relative;
+}
+/* end plack */
+
+/* about (red) */	
+.plackredleft {float: left; background: url(../images/redtlcorner.gif) no-repeat top left;
+            background-color: #81070b; width: 200px; height: 400px;}
+.plackredleft div{
+	height: 400px; 
+	background: url(../images/about.gif) no-repeat;
+	background-position: 100% 10%;
+	}            
+.plackredstripe1 {float: left; background-color: white; width: 2px; height: 400px;}
+.plackredstripe2 {float: left; background-color: #c1181e; width: 20px; height: 400px;}
+.plackredright {float: left; background: url(../images/redtrcorner.gif) no-repeat top right;
+                background-color: #9d080d; width: 538px; height: 400px;}
+.plackredleftb {float: left; background: url(../images/redblcorner.gif) no-repeat bottom left;
+                background-color: #81070b; width: 200px; height: 8px;}
+.plackredstripeb1 {float: left; background-color: white; width: 2px; height: 8px;}
+.plackredstripeb2 {float: left; background-color: #c1181e; width: 20px; height: 8px;}
+.plackredrightb {float: left; background: url(../images/redbrcorner.gif) no-repeat bottom right;
+                background-color: #9d080d; width: 538px; height: 8px;}
+/* end about (red) */
+
+/* contact (orange) */	
+.plackorangeleft {float: left; background: url(../images/orangetlcorner.gif) no-repeat top left;
+            background-color: #e39f0f; width: 200px; height: 400px;}
+.plackorangeleft div{height: 400px;
+	background: url(../images/contact.gif) no-repeat;
+	background-position: 100% 10%;
+	}            
+.plackorangestripe1 {float: left; background-color: white; width: 2px; height: 400px;}
+.plackorangestripe2 {float: left; background-color: #fdc03e; width: 20px; height: 400px;}
+.plackorangeright {float: left; background: url(../images/orangetrcorner.gif) no-repeat top right;
+                background-color: #dfac40; width: 538px; height: 400px;}
+.plackorangeleftb {float: left; background: url(../images/orangeblcorner.gif) no-repeat bottom left;
+                background-color: #e39f0f; width: 200px; height: 8px;}
+.plackorangestripeb1 {float: left; background-color: white; width: 2px; height: 8px;}
+.plackorangestripeb2 {float: left; background-color: #fdc03e; width: 20px; height: 8px;}
+.plackorangerightb {float: left; background: url(../images/orangebrcorner.gif) no-repeat bottom right;
+                background-color: #dfac40; width: 538px; height: 8px;}
+/* end about (orange) */
+
+/* solution (green) */	
+.plackgreenleft {float: left; background: url(../images/greentlcorner.gif) no-repeat top left;
+            background-color: #637d2f; width: 200px; height: 400px;}
+.plackgreenleft div{height: 400px; background: url(../images/solution.gif) no-repeat;
+		background-position: 100% 10%;
+}            
+.plackgreenstripe1 {float: left; background-color: white; width: 2px; height: 400px;}
+.plackgreenstripe2 {float: left; background-color: #99b366; width: 20px; height: 400px;}
+.plackgreenright {float: left; background: url(../images/greentrcorner.gif) no-repeat top right;
+                background-color: #7c9251; width: 538px; height: 400px;}
+.plackgreenleftb {float: left; background: url(../images/greenblcorner.gif) no-repeat bottom left;
+                background-color: #637d2f; width: 200px; height: 8px;}
+.plackgreenstripeb1 {float: left; background-color: white; width: 2px; height: 8px;}
+.plackgreenstripeb2 {float: left; background-color: #99b366; width: 20px; height: 8px;}
+.plackgreenrightb {float: left; background: url(../images/greenbrcorner.gif) no-repeat bottom right;
+                background-color: #7c9251; width: 538px; height: 8px;}
+.plackgreenleftmid {background-color: #637d2f;}
+.plackgreenrightmid {background-color: #7c9251;}
+/* end solution (green) */
+ 
+/* service (blue) */	
+.plackblueleft {float: left; background: url(../images/bluetlcorner.gif) no-repeat top left;
+            background-color: #0f6470; width: 200px; height: 400px;}
+.plackblueleft div{height: 400px; background: url(../images/service.gif) no-repeat;
+		background-position: 100% 10%;
+}            
+.plackbluestripe1 {float: left; background-color: white; width: 2px; height: 400px;}
+.plackbluestripe2 {float: left; background-color: #53a3ae; width: 20px; height: 400px;}
+.plackblueright {float: left; background: url(../images/bluetrcorner.gif) no-repeat top right;
+                background-color: #3a7c85; width: 538px; height: 400px;}
+.plackblueleftb {float: left; background: url(../images/blueblcorner.gif) no-repeat bottom left;
+                background-color: #0f6470; width: 200px; height: 8px;}
+.plackbluestripeb1 {float: left; background-color: white; width: 2px; height: 8px;}
+.plackbluestripeb2 {float: left; background-color: #53a3ae; width: 20px; height: 8px;}
+.plackbluerightb {float: left; background: url(../images/bluebrcorner.gif) no-repeat bottom right;
+                background-color: #3a7c85; width: 538px; height: 8px;}
+.plackblueleftmid {background-color: #0f6470;}
+.plackbluerightmid {background-color: #3a7c85;}
+/* end service (blue) */
+
+.thumbnail
+{
+	float: left;
+	width: 150px;
+	height: 170px;
+	border: 1px solid #999;
+	margin: 0 3px 3px 0;
+	vertical-align: bottom;	
+}
+
+.clearboth { clear: both; }
+
+.selector
+{
+    text-align: left;
+    background-color: #4169e1;
+    color: white;
+    font-size: 8pt;
+    font-family: Verdana,sans-serif;
+    padding:0 0 0 0;
+    margin:0 0 0 0;
+}
+ .selector a{text-decoration:underline;padding-left:4px;padding-right:4px;color: white;}   
+ .selector a:visited{text-decoration:underline;padding-left:4px;padding-right:4px;color: white;}   
+
+.sitemaptable
+{
+    padding-left: 50px;
+    padding-top: 0;
+    margin-top: 0;
+    font-size: 12px;
+    color: White;
+}
+
+.sitemaptable a
+{
+color: White;
+}
+
+.sitemaptable strong
+{
+font-size:larger;
+}

@@ -1,0 +1,79 @@
+/********************************************************
+* Global Rules
+********************************************************/
+
+* { 
+	margin: 0; 
+	padding: 0; 
+	outline: none; 
+}
+
+img {
+	border: 0;
+}
+
+a, a:link {
+	color: #fff;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+body, .home_page {
+    font: normal 10px Times, serif;
+    background-color: #000;
+    color: #fff;
+}
+
+#container {
+    width: 760px;
+    margin: 1em auto;
+    margin-top: 0;
+    text-align: left;
+    position: relative;
+}
+
+#container_inner {
+    width: 760px;
+   height: 500px;
+}
+
+.home_page #container #container_inner {
+    background: #000  url(../images/katie_background.png) no-repeat;
+}
+
+.video_pages #container #container_inner {
+    background: #000  url(../images/katie_stranger_than_fiction.png) no-repeat;
+}
+
+#video_object {
+	text-align: center;
+	padding: 120px 0 0 0;
+}
+
+#mothers_story {
+    background: #000  url(../images/acrobat.png) no-repeat;
+	position: absolute;
+	left: 180px;
+	top: 410px;
+	padding: 0 0 0 35px;
+}
+
+#mothers_story h3 {
+	font-style: italic;
+	font-weight: normal;
+}
+
+p.video_links {
+	position: absolute;
+	left: 215px;
+	top: 363px;
+}
+
+#footer {
+    font: normal 9px Helvetica Neue, arial, verdana, sans-serif;
+	position: absolute;
+	top: 500px;
+}

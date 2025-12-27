@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<rss version="2.0">
+  <channel>
+    <title>digital|GENIUS</title>
+    <description>The ultimate compendium of knowledge</description>
+    <link>http://www.purecreate.net/podcast.htm</link>
+    <docs>http://blogs.law.harvard.edu/tech/rss</docs>
+    <lastBuildDate>Thu, 30 Nov 2006 17:58:33 -0600</lastBuildDate>
+    <pubDate>Thu, 30 Nov 2006 17:56:11 -0600</pubDate>
+    <generator>FeedForAll v1.0 (1.0.2.0) unlicensed version</generator>
+    <item>
+      <title>WebPages 101</title>
+      <description>Make a really cool website in one easy lesson</description>
+      <link>http://www.digitalgenius.tv</link>
+      <enclosure url="http://www.purecreate.net/assets/podcasts/1.mp3" length="2590704" type="audio/mpeg"></enclosure>
+      <pubDate>Thu, 30 Nov 2006 17:56:11 -0600</pubDate>
+    </item>
+  </channel>
+</rss>

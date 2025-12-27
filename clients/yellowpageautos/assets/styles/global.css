@@ -1,0 +1,210 @@
+/* --------------------------------------------
+
+   YellowPageAutos
+   Copyright (c) YellowPageAutos.com
+   Coded by Jordan Wollman (The CSS Master)
+
+----------------------------------------------- */
+/* -- All Your Styles Are Belong To Us -------- */
+/* -------------------------------------------- */
+
+/* =GLOBAL
+----------------------------------------------- */
+* { margin: 0; padding: 0; }
+body { color: #333; font: 9pt Arial, Helvetica, sans-serif; background: url(../images/body_bg.gif) 0 0 repeat-x; }
+
+a { color: #2A94D1; text-decoration: underline; }
+a:hover { color: #000; }
+a img { border: none; }
+
+
+/* =STRUCTURE
+----------------------------------------------- */
+div.wrapper { position: relative; width: 995px; margin: 0 auto; background: #FFF; }
+div.masthead { width: 995px; background: url(../images/masthead_bg.jpg) 0 0 no-repeat; }
+div.masthead h1 { margin: 0; }
+div.masthead a { height: 0; overflow: hidden; padding-top: 70px; display: block; }
+
+
+/* =NAV
+----------------------------------------------- */
+div.nav_container { position: relative; background: url(../images/nav_bg.gif) 0 0 no-repeat; float: left; width: 995px; font-family: "Arial Narrow", "Trebuchet MS", Arial; }
+div.nav_container ul { margin: 0; }
+div.nav_container ul li { display: block; float: left; text-transform: uppercase; }
+
+ul.nav_main { position: relative; left: 20px; float: left; margin: 0; }
+ul.nav_main li a { display: block; padding: 12px 16px 10px; color: #FFF; text-decoration: none; background: url(../images/nav_main_sep.gif) 100% 0 no-repeat; }
+ul.nav_main li a:hover { color: #FFC40C; }
+ul.nav_main li a.last { background: 200% 0; }
+
+ul.nav_main li.active { background: url(../images/nav_active_left.gif) 0 100% no-repeat; font-weight: bold; }
+ul.nav_main li.active a { color: #000; background: url(../images/nav_active_right.gif) 100% 100% no-repeat; padding: 13px 46px 19px 16px; }
+
+ul.nav_main li.push a { padding: 13px 16px 9px 0; }
+
+ul.nav_secondary { position: relative; right: 20px; float: right; margin: 0; }
+ul.nav_secondary li { font-weight: bold; }
+ul.nav_secondary li a { display: block; padding: 12px 12px 10px 28px; color: #000; text-decoration: none; background: url(../images/nav_secondary_bg.gif) 0 0 no-repeat; }
+ul.nav_secondary li a:hover { color: #2A94D1; }
+
+
+/* =COLUMNS
+----------------------------------------------- */
+div.col1 { position: relative; width: 650px; float: left; left: 20px; }
+
+div.col1 div.content_fade { background: url(../images/col1_content_fade_bg.gif) 0 0 no-repeat; width: 610px; padding: 20px; float: left; }
+div.col1 div.content_fade p { color: #666; }
+
+div.col1 div.content { width: 610px; float: left; background: url(../images/content_bg.gif) 0 0 repeat-x; padding: 20px; }
+div.col1 div.content h3 { font-size: 20pt; font-family: "Arial Narrow", "Trebuchet MS", Arial; }
+
+div.col2 { position: relative; width: 295px; float: right; right: 20px; }
+div.col2 h2 { font-size: 8.5pt; color: #CCC; text-align: center; font-weight: normal; margin-bottom: 1em; }
+div.col2 img { margin-bottom: 1em; }
+div.col2 div.adcol1 { width: 125px; float: left; }
+div.col2 div.adcol2 { width: 160px; float: right; }
+
+div.colw { position: relative; left: 20px; width: 955px; margin-bottom: 4px; float: left; }
+div.colw div.banner_buttons { float: right; width: 195px; padding-top: 16px; }
+div.colw div.banner_buttons a { display: block; width: 195px; background: url(../images/btn_1.gif) 0 0 no-repeat; text-align: center; padding: 7px 0; color: #000; font-weight: bold; text-decoration: none; margin-bottom: 4px; }
+div.colw div.banner_buttons a:hover { background: url(../images/btn_1.gif) 100% 0 no-repeat; }
+
+
+/* =SEARCH
+----------------------------------------------- */
+div.search { width: 610px; padding: 0 20px 10px 20px; margin-bottom: 4px; float: left; background: #FFC40C url(../images/search_footer_bg.gif) 0 100% no-repeat; }
+div.search div.s1,
+div.search div.s2,
+div.search div.s3 { width: 195px; margin-right: 10px; float: left; }
+div.search div.s3 { margin: 0; }
+
+div.search div.split { width: 95px; padding-top: 1px; }
+div.search div.split select.distance { width: 46px; float: left; }
+div.search div.split span.miles { display: block; float: left; padding: 6px 0 0 4px; font-size: 8.5pt; }
+
+div.search select { width: 100%; margin-bottom: .5em; border: 1px solid #666; padding: 2px; color: #666;  }
+div.search input { font-size: 8.5pt; padding: 4px 4px 5px 4px; border: 1px solid #666; color: #666; margin-bottom: .6em; }
+div.search option { color: #666; }
+div.search label { font-size: 9pt; font-weight: bold; font-family: "Arial Narrow", "Trebuchet MS", Arial; color: #000; text-transform: uppercase; margin-bottom: .25em; display: block; float: left; width: 100%; }
+
+div.search input.radio { float: left; margin-right: .5em; border: 0; padding: 0; }
+div.search span.radio_desc { display: block; float: left; }
+div.search input.find { border: 0; }
+
+div.search h2 { font-size: 12pt; }
+
+
+/* =SECTION HEADER
+----------------------------------------------- */
+div.col1 div.section_header { width: 650px; height: 46px; background: url(../images/section_header_bg.gif) 0 0 no-repeat; float: left; }
+div.col1 div.section_header h2 { font-family: "Arial Narrow", "Trebuchet MS", Arial; background: url(../images/section_header_h2_left.gif) 0 0 no-repeat; float: left; }
+div.col1 div.section_header h2 span { display: block; background: url(../images/section_header_h2_right.gif) 100% 0 no-repeat; padding: 9px 60px 15px 20px; }
+div.col1 div.section_header h2 span.nocopy { width: 100px; }
+div.col1 div.section_header h2 a { color: #000; text-decoration: none; }
+div.col1 div.section_header h2 a:hover { text-decoration: underline; }
+div.col1 div.section_header div { float: right; padding-top: 8px; margin-right: 20px; }
+div.col1 div.section_header label { font-size: 8.5pt; font-weight: bold; }
+div.col1 div.section_header select { width: 170px; }
+div.col1 div.section_header li { display: block; float: left; font-size: 8pt; margin-left: 1em; }
+div.col1 div.section_header li a { display: block; color: #000; padding: 4px 0 4px 18px; text-decoration: none; }
+div.col1 div.section_header li a:hover { text-decoration: underline; }
+div.col1 div.section_header li.email a { background: url(../images/icn_email.gif) 0 50% no-repeat; }
+div.col1 div.section_header li.print a { background: url(../images/icn_print.gif) 0 50% no-repeat; }
+
+
+/* =TABLE
+----------------------------------------------- */
+table { margin: 0 0 1em 0; width: 100%; float: left; }
+table th { background: url(../images/tables/th_bg.gif) 0 0 repeat-x; text-align: left; padding: 4px 10px; color: #FFF; font-weight: normal; }
+table th,
+table td { border-bottom: 1px solid #FFF; }
+table th a { color: #FFF; text-decoration: none; }
+table th a:hover { color: #FFC40C; }
+table th.active_ascending a { color: #FFC40C; font-weight: bold; padding-right: 10px; background: url(../images/tables/th_arrow.gif) 100% 6px no-repeat; }
+table th.active_decending a { color: #FFC40C; font-weight: bold; padding-right: 10px; background: url(../images/tables/th_arrow.gif) 100% -31px no-repeat; }
+table td { padding: 20px 10px; background: url(../images/content_bg.gif) 0 0 repeat-x; vertical-align: top; }
+table td.yellow { background: #FFC40C; padding: 0; width: 10px; }
+
+
+/* =PAGINATION
+----------------------------------------------- */
+div.pagination { padding: 10px 0 20px 0; width: 650px; float: left; }
+div.pagination select { width: 50px; }
+
+div.listings { float: left; width: 50%; }
+div.numbers { float: right; width: 50%; }
+div.numbers ul { float: right; margin: .5em 0 0 0; }
+div.numbers li { float: left; display: block; margin-right: .5em; }
+div.numbers li a { display: block; padding: 2px 0 0 0; }
+
+div.numbers li.previous a { display: block; width: 17px; height: 17px; background: url(../images/icn_previous.gif) 0 100% no-repeat; padding: 0; }
+div.numbers li.previous a:hover { background: url(../images/icn_previous.gif) 0 0 no-repeat; }
+
+div.numbers li.next a { display: block; width: 17px; height: 17px; background: url(../images/icn_next.gif) 0 100% no-repeat; padding: 0; }
+div.numbers li.next a:hover { background: url(../images/icn_next.gif) 0 0 no-repeat; }
+
+
+/* =DRIVING
+----------------------------------------------- */
+div.driving { background: url(../images/col2_yellow_bg.gif) 0 100% no-repeat; width: 295px; float: left; }
+div.driving h3 { background: url(../images/col2_yellow_bg.gif) 0 0 no-repeat; width: 285px; padding: 10px 10px 0 10px; margin: 0 0 .5em 0; font-family: "Arial Narrow", "Trebuchet MS", Arial; }
+div.driving p { font-size: 8pt; }
+div.driving div { padding: 0 10px 10px 10px; }
+
+div.driving div div { margin-bottom: 10px; }
+
+div.driving div div.drive1 { padding: 0; width: 90px; float: left; margin-right: 10px; }
+div.driving div div.drive2 { padding: 0; width: 90px; float: left; }
+
+div.driving div div input { width: 80px; padding: 4px 4px 5px 4px; border: 1px solid #666; color: #666; }
+div.driving div div label { font-size: 8pt; display: block; font-weight: bold; margin-bottom: .5em; }
+
+
+/* =DETAILS
+----------------------------------------------- */
+div.details_left { width: 290px; float: left; }
+div.details_left td { padding: 3px 0; background: none; border-bottom: 1px solid #CCC; color: #000; }
+div.details_right { width: 300px; float: right; }
+div.details_right img { margin-bottom: 1em; }
+
+h2.header_yellow { width: 610px; float: left; padding: 20px; background: url(../images/col1_yellow_bg.gif) 0 0 no-repeat; }
+div.content_yellow { width: 610px; float: left; padding: 0 20px 20px 20px; background: url(../images/col1_yellow_bg.gif) 0 100% no-repeat; }
+div.content_yellow a { color: #000; }
+div.content_yellow a:hover { text-decoration: none; }
+div.content_yellow label { display: block; font-size: 8pt; font-weight: bold; margin-bottom: .5em; }
+div.content_yellow input,
+div.content_yellow textarea { display: block; border: 1px solid #666; padding: 4px; margin-bottom: 1em; }
+div.content_yellow select { margin-bottom: 1em; width: 130px; }
+div.content_yellow label span { font-size: 12pt; font-weight: normal; }
+
+
+/* =FOOTER
+----------------------------------------------- */
+div.footer { position: relative; width: 935px; float: left; left: 13px; padding: 20px; background: url(../images/footer_bg.gif) 0 0 no-repeat; }
+div.footer img { float: right; margin-right: 10px; }
+div.footer ul { float: left; width: 80%; margin-bottom: .5em; }
+div.footer ul li { float: left; display: block; margin-right: .5em; font-size: 8.5pt; }
+
+
+/* =BLOCK
+----------------------------------------------- */
+p, ul, ol, h1, h3, h4, h5, h6, table { margin: 0 0 1em 0; }
+h2, h4 { font-family: "Arial Narrow", "Trebuchet MS", Arial; }
+h4 { font-size: 9pt; margin: 0 0 .5em 0; }
+
+
+/* =MISC
+----------------------------------------------- */
+.clear { clear: both; }
+.left { float: left; }
+.right { float: right; }
+.description { font-size: 8pt; }
+.thumbs { font-size: 8pt; }
+.thumbs a { padding: 2px 0 2px 18px; background: url(../images/icn_thumb.gif) 0 0 no-repeat; }
+.find { width: 76px; height: 29px; margin-top: 1em; background: url(../images/find_bg.gif) 0 0 no-repeat; border: 0; cursor: pointer; float: right; }
+.enlarge { text-align: center; }
+.enlarge a { background: url(../images/icn_enlarge.gif) 0 50% no-repeat; padding: 2px 0 2px 18px; }
+.smallthumb img { margin-right: 1em; }
+a.buttons_2 { display: block; width: 119px; background: url(../images/btn_2.gif) 0 0 no-repeat; text-align: center; padding: 7px 0; color: #000; font-weight: bold; text-decoration: none; margin-bottom: 4px; }
+a.buttons_2:hover { background: url(../images/btn_2.gif) 100% 0 no-repeat; }
+.m10r { margin-right: 10px; }

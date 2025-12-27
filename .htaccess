@@ -1,0 +1,10 @@
+RewriteCond %{HTTP_HOST} ^purecreate.net$ [NC]
+RewriteRule ^(.*)$ http://www.purecreate.net/$1 [R=301,L]
+
+ErrorDocument 400 /400.html
+ErrorDocument 401 /401.html
+ErrorDocument 403 /403.html
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+
+AddHandler php5-script .php
